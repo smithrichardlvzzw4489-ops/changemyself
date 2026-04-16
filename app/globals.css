@@ -1,0 +1,19 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --bg: #faf8f5;
+  --fg: #0f0f12;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  color: var(--fg);
+  background: radial-gradient(1200px 600px at 10% -10%, #f3e8e4 0%, transparent 55%),
+    radial-gradient(900px 500px at 100% 0%, #e8efe8 0%, transparent 50%), var(--bg);
+  min-height: 100vh;
+}
